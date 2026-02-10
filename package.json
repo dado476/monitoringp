@@ -1,0 +1,32 @@
+
+{
+  "name": "agcabedi-monitoring",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "static-build": "vite build --base=./",
+    "cap-init": "cap init \"Agcabedi Monitor\" \"com.agcabedi.monitor\" --web-dir dist",
+    "cap-add-android": "cap add android",
+    "cap-sync": "cap sync"
+  },
+  "dependencies": {
+    "@google/genai": "^1.40.0",
+    "@supabase/supabase-js": "^2.39.7",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.5",
+    "@capacitor/cli": "^6.0.0"
+  }
+}

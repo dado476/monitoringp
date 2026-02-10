@@ -1,0 +1,7 @@
+{
+  "name": "Ağcabədi Pro Monitoring",
+  "description": "A comprehensive construction monitoring system for the Ağcabədi region, featuring report management, GPS tracking, and AI-powered summaries.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
